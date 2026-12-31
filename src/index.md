@@ -2,10 +2,12 @@
 title: draft730
 layout: base.njk
 ---
+
 <div class="header-row">
   <a class="u-email" rel="me" href="mailto:draft730@duck.com" style="display: none;"></a>
   <img src="/assets/avatar.png" alt="avatar" width="75" height="75">
   <h1>i'm <strong class="highlight">draft730.</strong> <h1 style="font-size: 2vh;">(she/her)</h1></h1>
+  <ws-widget type="listenbrainz" iid="40409" embed="iframe" class="now-playing"></ws-widget>
 </div>
 
 i'm a programmer and musician from the east-coast US.
