@@ -7,14 +7,13 @@ layout: base.njk
   <a class="u-email" rel="me" href="mailto:draft730@duck.com" style="display: none;"></a>
   <img src="/assets/avatar.png" alt="avatar" width="75" height="75">
   <h1>i'm <strong class="highlight">draft730.</strong> <h1 style="font-size: 2vh;">(she/her)</h1></h1>
-  <ws-widget type="listenbrainz" iid="40409" embed="iframe" width="640" height="480"></ws-widget>
+  <!-- <ws-widget type="listenbrainz" iid="40409" embed="iframe" width="640" height="480"></ws-widget> -->
+  <embed class="now-playing" src="https://widget.st/embed/40409"></embed>
 </div>
 
 i'm a programmer and musician from the east-coast US.
 
 i produce music under the name **auxidized** and am currently learning golang.
-
-<ws-widget type="listenbrainz" iid="40409" embed="iframe" width="640" height="480"></ws-widget>
 
 <details>
     <summary><strong>my links</strong></summary>
