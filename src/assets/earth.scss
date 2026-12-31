@@ -129,6 +129,8 @@ a {
 
 .now-playing {
     margin-left: auto;
+    max-width: 100%;
+    flex-shrink: 0;
 }
 
 .highlight {
